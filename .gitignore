@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode（Drive Play.xcodeproj 本体はコミット対象。ユーザー固有データのみ除外）
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# 個人設定（OAuth クライアントID等。テンプレートは Config/Secrets.example.xcconfig）
+Config/Secrets.xcconfig
+**/Secrets.xcconfig
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Windows
+Thumbs.db
+desktop.ini

@@ -7,18 +7,9 @@
 
 import SwiftUI
 
+/// Xcode テンプレートのエントリビュー。実体は RootView（Views/RootView.swift）。
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        RootView()
     }
-}
-
-#Preview {
-    ContentView()
 }

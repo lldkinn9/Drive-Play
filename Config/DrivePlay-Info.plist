@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Drive Play 追加 Info.plist（部分定義）
+  - ターゲット "Drive Play" の Build Settings: INFOPLIST_FILE = Config/DrivePlay-Info.plist
+  - GENERATE_INFOPLIST_FILE = YES のため、Xcode が生成するキー（向き・起動画面・シーン等）とマージされる。
+  - 同期フォルダ "Drive Play/" の外に置くこと（中に置くとリソースとして二重コピーされビルドエラーになる）。
+-->
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Drive Play</string>
+	<!-- Config/Secrets.xcconfig の GOOGLE_CLIENT_ID（App.xcconfig 経由）がビルド時に注入される -->
+	<key>GoogleClientID</key>
+	<string>$(GOOGLE_CLIENT_ID)</string>
+	<!-- Signing & Capabilities の Background Modes「Audio, AirPlay, and Picture in Picture」に相当 -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+	<!-- iPad で強制回転を機能させるため（iPadOS 26 以降は非推奨。実機で要確認） -->
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>

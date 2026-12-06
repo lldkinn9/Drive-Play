@@ -1,0 +1,13 @@
+{
+  "name": "drive-play",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Drive Play - Google ドライブのメディアを再生する個人専用 iOS / iPadOS アプリ",
+  "scripts": {
+    "version:bump": "node scripts/bump-version.js",
+    "version:check": "node scripts/bump-version.js --check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,5 @@
+// Drive Play バージョン設定
+// npm run version:bump により自動更新されます。手動で編集しないでください。
+// MARKETING_VERSION は package.json の version と常に一致させます。
+MARKETING_VERSION = 1.0.1
+CURRENT_PROJECT_VERSION = 2

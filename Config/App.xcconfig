@@ -1,0 +1,11 @@
+// Drive Play 共通ビルド設定
+// Xcode の Project → Info → Configurations で、ターゲット "Drive Play" の Debug / Release に本ファイルを指定する（初回のみ・Mac 側作業）。
+//
+// 注意:
+// - PRODUCT_BUNDLE_IDENTIFIER / DEVELOPMENT_TEAM / MARKETING_VERSION / CURRENT_PROJECT_VERSION は
+//   Drive Play.xcodeproj のターゲット設定が優先される（xcconfig より上位）。
+//   バージョンは npm run version:bump が project.xcproj と Version.xcconfig の両方を同期する。
+// - GOOGLE_CLIENT_ID は Secrets.xcconfig（Git 管理外）からのみ供給される。
+
+#include "Version.xcconfig"
+#include? "Secrets.xcconfig"
